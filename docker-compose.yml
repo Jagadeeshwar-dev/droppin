@@ -1,0 +1,49 @@
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: droppin
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: droppin_local_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - droppin_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d droppin"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ENVIRONMENT: production
+      DATABASE_URL: postgresql+psycopg://postgres:droppin_local_password@db:5432/droppin
+      SECRET_KEY: replace-this-with-a-long-random-secret-before-public-deploy
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      AUTO_CREATE_TABLES: "true"
+      AUTO_SEED_DEMO_DATA: "true"
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: http://localhost:8000/api/v1
+        VITE_USE_DEMO_DATA: "false"
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "3000:80"
+
+volumes:
+  droppin_pg_data:

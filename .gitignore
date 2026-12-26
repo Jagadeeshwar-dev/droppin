@@ -1,0 +1,30 @@
+# Dependencies & virtual environments
+node_modules/
+frontend/node_modules/
+backend/.venv/
+.venv/
+
+# Build outputs & caches
+dist/
+frontend/dist/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+
+# Local secrets & databases (NEVER commit these!)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+*.db
+backend/droppin.db
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

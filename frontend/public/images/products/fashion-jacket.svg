@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E8EEF5"/>
+    </radialGradient>
+    <linearGradient id="navy" x1="200" y1="140" x2="600" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="680" rx="200" ry="22" fill="#0F172A" opacity="0.11"/>
+  <g filter="url(#shadow)">
+    <!-- Hood -->
+    <path d="M312 184 C324 114, 476 114, 488 184 L468 232 H332 Z" fill="#1E293B"/>
+    <path d="M342 180 C352 138, 448 138, 458 180" stroke="#06B6D4" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+    <!-- Sleeves & Body -->
+    <path d="M332 214 L236 250 C206 262, 186 286, 178 320 L142 544 C140 558, 150 568, 164 570 L216 574 C228 574, 238 566, 240 554 L268 380 L264 636 C264 652, 276 664, 292 664 H508 C524 664, 536 652, 536 636 L532 380 L560 554 C562 566, 572 574, 584 574 L636 570 C650 568, 660 558, 658 544 L622 320 C614 286, 594 262, 564 250 L468 214 Z" fill="url(#navy)" stroke="#3B82F6" stroke-width="1.5" stroke-opacity="0.3"/>
+    <!-- Collar -->
+    <path d="M326 212 C356 260, 444 260, 474 212 L462 184 C434 214, 366 214, 338 184 Z" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+    <!-- Center cyan waterproof zipper -->
+    <line x1="400" y1="234" x2="400" y2="662" stroke="#06B6D4" stroke-width="6"/>
+    <rect x="394" y="294" width="12" height="22" rx="4" fill="#FFFFFF"/>
+    <!-- Chest pocket -->
+    <line x1="436" y1="364" x2="498" y2="364" stroke="#06B6D4" stroke-width="5" stroke-linecap="round"/>
+    <!-- Side pockets -->
+    <line x1="298" y1="490" x2="346" y2="544" stroke="#38BDF8" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="502" y1="490" x2="454" y2="544" stroke="#38BDF8" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Minimal cuff accents -->
+    <rect x="148" y="544" width="84" height="12" rx="6" fill="#020617"/>
+    <rect x="568" y="544" width="84" height="12" rx="6" fill="#020617"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E8EEF5"/>
+    </radialGradient>
+    <linearGradient id="upper" x1="180" y1="280" x2="620" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="200" y1="360" x2="600" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="28" stdDeviation="24" flood-color="#0F172A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="596" rx="252" ry="24" fill="#0F172A" opacity="0.11"/>
+  <g transform="rotate(-10 400 410)" filter="url(#shadow)">
+    <!-- Midsole -->
+    <path d="M148 486 C230 510, 470 514, 650 470 C668 466, 682 480, 676 498 C660 536, 560 548, 390 544 C228 540, 152 522, 134 504 C126 496, 134 482, 148 486 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M148 510 C280 538, 530 542, 662 504" stroke="#06B6D4" stroke-width="6" stroke-linecap="round"/>
+    <!-- Upper body -->
+    <path d="M150 486 L186 334 C194 300, 224 294, 246 312 C282 342, 344 352, 398 308 C416 294, 438 300, 448 318 C482 378, 570 398, 636 426 C662 436, 672 456, 654 470 C540 500, 250 512, 150 486 Z" fill="url(#upper)"/>
+    <!-- Navy heel counter -->
+    <path d="M156 484 L190 338 C196 312, 220 306, 236 318 L272 426 C262 464, 234 494, 156 484 Z" fill="#0F172A"/>
+    <!-- Electric cyan dynamic stripe -->
+    <path d="M234 454 C330 432, 430 416, 540 442 C446 456, 336 468, 226 476 Z" fill="url(#accent)"/>
+    <!-- Laces -->
+    <g stroke="#0F172A" stroke-width="6" stroke-linecap="round">
+      <line x1="406" y1="336" x2="434" y2="322"/>
+      <line x1="428" y1="360" x2="458" y2="344"/>
+      <line x1="454" y1="382" x2="486" y2="366"/>
+      <line x1="484" y1="400" x2="516" y2="386"/>
+    </g>
+    <!-- Tongue & pull tab -->
+    <path d="M196 322 L176 286" stroke="#06B6D4" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

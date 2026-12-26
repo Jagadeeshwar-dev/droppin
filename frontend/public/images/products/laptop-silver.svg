@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E8EEF5"/>
+    </radialGradient>
+    <linearGradient id="lid" x1="150" y1="180" x2="650" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="display" x1="190" y1="200" x2="620" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="base" x1="80" y1="510" x2="720" y2="590" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#0F172A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="606" rx="300" ry="26" fill="#0F172A" opacity="0.11"/>
+  <g filter="url(#shadow)">
+    <!-- Screen lid -->
+    <rect x="166" y="182" width="468" height="314" rx="22" fill="#0F172A" stroke="url(#lid)" stroke-width="5"/>
+    <rect x="182" y="198" width="436" height="278" rx="10" fill="url(#display)"/>
+    <circle cx="520" cy="276" r="110" fill="#38BDF8" opacity="0.45"/>
+    <path d="M182 370 C280 280, 390 430, 500 310 C550 260, 595 290, 618 250 V476 H182 Z" fill="#06B6D4" opacity="0.32"/>
+    <path d="M182 418 C310 340, 420 450, 618 330 V476 H182 Z" fill="#0F172A" opacity="0.4"/>
+    <circle cx="400" cy="191" r="3" fill="#475569"/>
+    <!-- Hinge & Base -->
+    <path d="M88 504 H712 L680 562 C674 574 662 580 648 580 H152 C138 580 126 574 120 562 Z" fill="url(#base)"/>
+    <path d="M88 504 H712 L704 522 H96 Z" fill="#CBD5E1"/>
+    <rect x="174" y="510" width="452" height="10" rx="3" fill="#1E293B" opacity="0.72"/>
+    <rect x="336" y="532" width="128" height="32" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+    <rect x="364" y="502" width="72" height="7" rx="3.5" fill="#94A3B8"/>
+  </g>
+</svg>
